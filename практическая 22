@@ -1,0 +1,57 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0,"");
+
+	const int SIZE = 10;
+	int arrInt[SIZE] = {1,76,2,67,3,2,5,8,7,13};
+	short arrShort[SIZE] = {67,9,12,3,24,4,2};
+	long arrLong[SIZE] = {18,35,6,7,46,59,1,8,7,3};
+	float arrFloat[SIZE] = {1.8,3.7,4.5,6.8,7.2,3.6,4.5,7.8,6.8,9.7};
+	double arrDouble[SIZE] = {1.3,2.5,3.1,4.5,4.4,1.3,7.8,8.9,7.6,4.6};
+	char arrChar[SIZE] = {'c','s','sdc','sex','asd','df','sdf','e','ds','fd'};
+	bool arrBool[SIZE] = {true, true, true, true, true, false, false, false, false,true };
+	string arrString[SIZE] = {"1qef","adf","ref","ad","d","af","123","f","as",};
+
+	cout << "Int" << endl;
+	for (int i = 0; i <SIZE; i++) {
+		cout<< arrInt[i] << endl;
+	}
+	
+	cout << "Short"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrShort[i] << endl;
+	}
+	
+	cout << "Long"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrLong[i] << endl;
+	}
+	
+	cout << "float"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrFloat[i] << endl;
+	}
+	
+	cout << "double"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrDouble[i] << endl;
+	}
+	
+	cout << "char"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrChar[i] << endl;
+	}
+	
+	cout << "bool"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrBool[i] << endl;
+	}
+	
+	cout << "string"<<endl;
+	for (int i = 0; i < SIZE; i++) {
+		cout << arrString[i] << endl;
+	}
+
+}
